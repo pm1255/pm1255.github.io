@@ -2,6 +2,14 @@
   Yi Pan, <strong class="self-author">Miao Pan</strong>, Qi Lu, Jiaming Huang, Man Zhang, Siteng Huang, Xin Li, Jie Zhang, Yongliang Shen, Xuhong Zhang, and Wenqi Zhang.<br>
   *NeurIPS 2026.*<br> [[Paper]](https://arxiv.org/abs/2607.01804) [[Project]](https://zju-omniai.github.io/vla-corrector/) [[Code]](https://github.com/ZJU-OmniAI/vla-corrector)
 
+- **EmbodiedMemory-Bench: Benchmarking Embodied Memory for Long-Horizon Embodied Tasks.**<br>
+  Lizhou Liang, Xinyu Zhong, <strong class="self-author">Miao Pan</strong>, Xiaohe Zhou, Xuanyu Liu, Qinfeng Li, Peng Li, Jintao Chen, Xuhong Zhang, and Wenqi Zhang.<br>
+  *AAAI 2027.*<br> [[Paper]](https://arxiv.org/abs/2609.28236) [[Project]](https://zju-omniai.github.io/Embodied-Omni/EmbodiedMemoryBench/) [[Code]](https://github.com/ZJU-OmniAI/Embodied-Omni) [[Dataset]](https://huggingface.co/datasets/lzLiang/EmbodiedMemoryBench)
+
+- **Scene-Designer: Learning Design Intelligence for Agentic 3D Scene Generation.**<br>
+  Xuanyu Liu, Hongyan Feng, <strong class="self-author">Miao Pan</strong>, Sunlai Chen, Lizhou Liang, SUN Bing, Wenqi Zhang, and Xuhong Zhang.<br>
+  *AAAI 2027.*<br> [[Paper]](https://arxiv.org/abs/2610.23121) [[Project]](https://zju-omniai.github.io/Scene-Designer/) [[Code]](https://github.com/ZJU-OmniAI/Scene-Designer)
+
 - **Mitigating Manifold Departure: Uncertainty-Aware Subspace Rectification for Trustworthy MLLM Decoding.**<br>
   Yingxuan Zhuang, Jingxiao Yang, <strong class="self-author">Miao Pan</strong>, Cheng Tan, Yuxiang Cai, Siwei Tan, Chen Zhi, Xuhong Zhang, Jianwei Yin, and Jintao Chen.<br>
   *ICML 2026.*<br> [[Paper]](https://arxiv.org/abs/2606.09859)
@@ -48,14 +56,6 @@
 
 - **Rubrics4VLA: Shaping Safer and More Reliable VLA Trajectory with Evolving Rubrics.**<br>
   Qiuting Yu, <strong class="self-author">Miao Pan</strong>, Jiarun Li, Kaili Liu, Sicheng He, Tao Zhang, Jintao Chen, Yongliang Shen, Xuhong Zhang, and Wenqi Zhang.
-
-- **EmbodiedMemory-Bench: Benchmarking Embodied Memory for Long-Horizon Embodied Tasks.**<br>
-  Lizhou Liang, Xinyu Zhong, <strong class="self-author">Miao Pan</strong>, Xiaohe Zhou, Xuanyu Liu, Qinfeng Li, Peng Li, Jintao Chen, Xuhong Zhang, and Wenqi Zhang.<br>
-  [[Paper]](https://arxiv.org/abs/2609.28236) [[Project]](https://zju-omniai.github.io/Embodied-Omni/EmbodiedMemoryBench/) [[Code]](https://github.com/ZJU-OmniAI/Embodied-Omni) [[Dataset]](https://huggingface.co/datasets/lzLiang/EmbodiedMemoryBench)
-
-- **Scene-Designer: Learning Design Intelligence for Agentic 3D Scene Generation.**<br>
-  Xuanyu Liu, Hongyan Feng, <strong class="self-author">Miao Pan</strong>, Sunlai Chen, Lizhou Liang, SUN Bing, Wenqi Zhang, and Xuhong Zhang.<br>
-  [[Paper]](https://arxiv.org/abs/2610.23121) [[Project]](https://zju-omniai.github.io/Scene-Designer/) [[Code]](https://github.com/ZJU-OmniAI/Scene-Designer)
 
 - **Stabilizing RL Fine-Tuning of Diffusion VLAs with Sparse MoE Action Heads: Advantage- and Noise-Aware Load Balancing and Geometric-Mean Ratio.**<br>
   Jiarun Li<sup aria-label="equal contribution">&#42;</sup>, <strong class="self-author">Miao Pan</strong><sup aria-label="equal contribution">&#42;</sup>, Qiuting Yu, Yangfan Xie, Wenqi Zhang, Zicheng Liu, Jintao Chen, and Xuhong Zhang.<br>
