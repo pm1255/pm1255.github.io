@@ -8,11 +8,11 @@
 
 - **DEEPO: Dual-Entropy Enhanced Policy Optimization for Hallucination in MLLMs.**<br>
   Yingxuan Zhuang, <strong class="self-author">Miao Pan</strong>, Wangjie Gan, Jingxiao Yang, Fan Wang, Weiming Liu, Cheng Tan, Xuhong Zhang, and Jintao Chen.<br>
-  *ICLR 2027.*<br> [[Paper]](https://arxiv.org/abs/2609.28570) [[OpenReview]](https://openreview.net/forum?id=ddUktvl59g)
+  *ICLR 2027.*<br> [[Paper]](https://openreview.net/forum?id=ddUktvl59g)
 
 - **VLA-Hallucination: Diagnosing and Mitigating Hallucination Failures in Vision-Language-Action Models.**<br>
   Zhewen Zou, <strong class="self-author">Miao Pan</strong>, Jiaming Huang, Sicheng He, Yi Pan, Jie Zhang, Zeke Wang, Jun Zhang, Wenqi Zhang, and Xuhong Zhang.<br>
-  *ICLR 2027.*<br> [[OpenReview]](https://openreview.net/forum?id=EhaPJk4t0Z)
+  *ICLR 2027.*<br> [[Paper]](https://openreview.net/forum?id=EhaPJk4t0Z)
 
 - **VLA-Corrector: Lightweight Detect-and-Correct Inference for Adaptive Action Horizon.**<br>
   Yi Pan, <strong class="self-author">Miao Pan</strong>, Qi Lu, Jiaming Huang, Man Zhang, Siteng Huang, Xin Li, Jie Zhang, Yongliang Shen, Xuhong Zhang, and Wenqi Zhang.<br>
