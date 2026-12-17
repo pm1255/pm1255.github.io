@@ -1,7 +1,7 @@
 
 
 const contentDir = 'contents/'
-const contentVersion = 'cv20261202a'
+const contentVersion = 'cv20261217a'
 const sectionNames = ['home', 'papers', 'internship', 'awards']
 const localizedSections = new Set(['home', 'internship', 'awards'])
 const supportedLanguages = new Set(['en', 'zh'])
@@ -44,6 +44,7 @@ const copy = {
         'date-13': 'Jun 30, 2025',
         'date-14': 'Oct 26, 2026',
         'date-15': 'Dec 1, 2026',
+        'date-16': 'Dec 17, 2026',
         'update-1': 'is now online with its project page, code, and model resources.',
         'update-2': 'was accepted to NeurIPS 2026.',
         'update-3': 'was presented orally at INFOCOM 2026 in Tokyo, Japan.',
@@ -59,6 +60,7 @@ const copy = {
         'update-13': 'was accepted to ICCAD 2025.',
         'update-14': 'is now available with its paper, project page, and code.',
         'update-15': 'were accepted to AAAI 2027.',
+        'update-16': 'were accepted to ICLR 2027.',
         'kicker-publications': 'Research',
         'publications-title': 'Papers',
         'paper-filter-bar': 'Paper topics',
@@ -107,6 +109,7 @@ const copy = {
         'date-13': '2025 年 6 月 30 日',
         'date-14': '2026 年 10 月 26 日',
         'date-15': '2026 年 12 月 1 日',
+        'date-16': '2026 年 12 月 17 日',
         'update-1': '已上线，项目主页、代码和模型资源同步公开。',
         'update-2': '已被 NeurIPS 2026 录用。',
         'update-3': '于 2026 年在日本东京举行的 INFOCOM 2026 上作了口头报告。',
@@ -122,6 +125,7 @@ const copy = {
         'update-13': '已被 ICCAD 2025 录用。',
         'update-14': '论文、项目主页和代码现已公开。',
         'update-15': '均被 AAAI 2027 录用。',
+        'update-16': '均被 ICLR 2027 录用。',
         'kicker-publications': '研究',
         'publications-title': '论文',
         'paper-filter-bar': '论文领域',
@@ -142,8 +146,8 @@ const copy = {
 const paperCategoryRules = [
     { key: 'networks', matches: ['regret-optimal', 'sampling the ornstein', 'fractional reinforcement'] },
     { key: 'trust', matches: ['ragfort', 'do not merge'] },
-    { key: 'agents', matches: ['dtca:', 'mitigating manifold', 'gft:', 'ground what you see', 'verirl', 'sare:', 'spatial-interactor', 'show,'] },
-    { key: 'embodied', matches: ['vla-corrector', 'vla-δ', 'embodied-navigator', 'rubrics4vla', 'embodiedmemory', 'scene-designer', 'stabilizing rl'] },
+    { key: 'agents', matches: ['dtca:', 'deepo:', 'mitigating manifold', 'gft:', 'ground what you see', 'verirl', 'sare:', 'spatial-interactor', 'show,'] },
+    { key: 'embodied', matches: ['vla-corrector', 'vla-δ', 'vla-hallucination', 'embodied-navigator', 'rubrics4vla', 'embodiedmemory', 'scene-designer', 'stabilizing rl'] },
 ]
 
 let renderSequence = 0

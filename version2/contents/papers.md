@@ -1,3 +1,19 @@
+- **Show, Don't Tell: Evaluating Spatial Cognition in Generative Pixels Rather Than LLM Text.**<br>
+  Xu Wang<sup aria-label="equal contribution">&#42;</sup>, Kaixiang Yao<sup aria-label="equal contribution">&#42;</sup>, <strong class="self-author">Miao Pan</strong>, Xiaohe Zhou, Xuanyu Liu, Wenqi Zhang, and Xuhong Zhang.<br>
+  *ICLR 2027.*<br> [[Paper]](https://arxiv.org/abs/2607.21072) [[Project]](https://zju-omniai.github.io/ProVisE/) [[Code]](https://github.com/ZJU-OmniAI/ProVisE)
+
+- **VLA-Δ: Learning Physical State Transition for Vision-Language-Action Models.**<br>
+  Qi Lu, Jiarun Li, Ce Zhang, <strong class="self-author">Miao Pan</strong>, Yi Pan, Xu Wang, Wenqi Zhang, and Xuhong Zhang.<br>
+  *ICLR 2027.*<br> [[Paper]](https://arxiv.org/abs/2610.21306) [[Project]](https://zju-omniai.github.io/VLA-Delta/) [[Code]](https://github.com/ZJU-OmniAI/VLA-Delta) [[Model]](https://huggingface.co/t0rn0d0) [[Daily Paper]](https://huggingface.co/papers/2610.21306)
+
+- **DEEPO: Dual-Entropy Enhanced Policy Optimization for Hallucination in MLLMs.**<br>
+  Yingxuan Zhuang, <strong class="self-author">Miao Pan</strong>, Wangjie Gan, Jingxiao Yang, Fan Wang, Weiming Liu, Cheng Tan, Xuhong Zhang, and Jintao Chen.<br>
+  *ICLR 2027.*<br> [[Paper]](https://arxiv.org/abs/2609.28570) [[OpenReview]](https://openreview.net/forum?id=ddUktvl59g)
+
+- **VLA-Hallucination: Diagnosing and Mitigating Hallucination Failures in Vision-Language-Action Models.**<br>
+  Zhewen Zou, <strong class="self-author">Miao Pan</strong>, Jiaming Huang, Sicheng He, Yi Pan, Jie Zhang, Zeke Wang, Jun Zhang, Wenqi Zhang, and Xuhong Zhang.<br>
+  *ICLR 2027.*<br> [[OpenReview]](https://openreview.net/forum?id=EhaPJk4t0Z)
+
 - **VLA-Corrector: Lightweight Detect-and-Correct Inference for Adaptive Action Horizon.**<br>
   Yi Pan, <strong class="self-author">Miao Pan</strong>, Qi Lu, Jiaming Huang, Man Zhang, Siteng Huang, Xin Li, Jie Zhang, Yongliang Shen, Xuhong Zhang, and Wenqi Zhang.<br>
   *NeurIPS 2026.*<br> [[Paper]](https://arxiv.org/abs/2607.01804) [[Project]](https://zju-omniai.github.io/vla-corrector/) [[Code]](https://github.com/ZJU-OmniAI/vla-corrector)
@@ -46,10 +62,6 @@
   Hongze Chen, <strong class="self-author">Miao Pan</strong>, Lizhou Liang, Qinfeng Li, Xinyin Ma, Yongliang Shen, Weishi Wang, Daniel Dahlmeier, Xuhong Zhang, and Wenqi Zhang.<br>
   [[Paper]](https://arxiv.org/abs/2610.35201) [[Project]](https://zju-omniai.github.io/DTCA/) [[Code]](https://github.com/ZJU-OmniAI/DTCA)
 
-- **VLA-Δ: Learning Physical State Transition for Vision-Language-Action Models.**<br>
-  Qi Lu, Jiarun Li, Ce Zhang, <strong class="self-author">Miao Pan</strong>, Yi Pan, Xu Wang, Wenqi Zhang, and Xuhong Zhang.<br>
-  [[Paper]](https://arxiv.org/abs/2610.21306) [[Project]](https://zju-omniai.github.io/VLA-Delta/) [[Code]](https://github.com/ZJU-OmniAI/VLA-Delta) [[Model]](https://huggingface.co/t0rn0d0) [[Daily Paper]](https://huggingface.co/papers/2610.21306)
-
 - **Embodied-Navigator: Point, Think, Memorize, and Align for Efficient Navigation.**<br>
   Hongyan Feng, Sunlai Chen, Xuanyu Liu, <strong class="self-author">Miao Pan</strong>, Yangfan Xie, Yuxiang Cui, Zhongxiang Zhou, Rong Xiong, Wenqi Zhang, Jianwei Yin, Yueting Zhuang, and Xuhong Zhang.<br>
   [[Paper]](https://arxiv.org/pdf/2608.17512) [[Project]](https://zju-omniai.github.io/Embodied-Navigator/) [[Model]](https://huggingface.co/UnderTides/Embodied-Navigator-7B-GRPO) [[Code]](https://github.com/ZJU-OmniAI/Embodied-Navigator)
@@ -68,10 +80,6 @@
 - **Spatial-Interactor: Learning Spatial Reasoning through Interaction with the Observable Physical World.**<br>
   Kaixiang Yao, Xu Wang, <strong class="self-author">Miao Pan</strong>, Hu Xiyue, Weishi Wang, Daniel Dahlmeier, Jintao Chen, Yongliang Shen, Xuhong Zhang, and Wenqi Zhang.<br>
   [[Paper]](https://arxiv.org/abs/2609.23038) [[Project]](https://zju-omniai.github.io/Spatial-Interactor/) [[Code]](https://github.com/ZJU-OmniAI/Spatial-Interactor)
-
-- **Show, Don't Tell: Evaluating Spatial Cognition in Generative Pixels Rather Than LLM Text.**<br>
-  Xu Wang<sup aria-label="equal contribution">&#42;</sup>, Kaixiang Yao<sup aria-label="equal contribution">&#42;</sup>, <strong class="self-author">Miao Pan</strong>, Xiaohe Zhou, Xuanyu Liu, Wenqi Zhang, and Xuhong Zhang.<br>
-  [[Paper]](https://arxiv.org/abs/2607.21072) [[Project]](https://zju-omniai.github.io/ProVisE/) [[Code]](https://github.com/ZJU-OmniAI/ProVisE)
 
 - **A Scalable and Convergent Fractional Reinforcement Learning Framework for AoI-Optimal Decision Making in Edge Systems.**<br>
   <strong class="self-author">Miao Pan</strong><sup aria-label="equal contribution">&#42;</sup>, Han Xu<sup aria-label="equal contribution">&#42;</sup>, Jiayu Pan, Songwei Zhang, and Tie Qiu.
